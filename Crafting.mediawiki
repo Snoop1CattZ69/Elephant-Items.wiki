@@ -1,0 +1,65 @@
+<blockquote><b>
+Version: 1.4+<br>
+Allow you to make crafting without using third-party recipe plugins</b>
+Implemented features:
+* Supports all meta-data on item.
+* Unique high-perfomance and easy conditions setup for ingredients and results.
+</blockquote>
+== Creating ingredient with conditions ==
+<b>TIP: All options works with result.</b>
+
+=== Example ===
+<b>@</b> - Used as param separator.<br>
+<b><nowiki>#</nowiki></b> - Used as lore separator.
+{|
+|-
+|Option
+|Value
+|-
+|Param 1:
+| Material: IRON_SWORD
+|-
+|Param 2:
+| Data: 0
+|-
+|Param 3:
+| DisplayName: '&3Iron Sword'
+|-
+|Param 4:
+| Lore: &3Awesome#&2Multi-line#&1Lore
+|-
+|}
+{|
+|-
+|Result:
+| IRON_SWORD@0@&3Iron Sword@&3Awesome#&2Multi-line#&1Lore
+|-
+|}
+== Manual recipe creating ==
+====Example:====
+ exsword-craft:
+   special:
+     INGOT: IRON_INGOT@0@&bIsobyte Ingot@&7Created from hard-pressed iron.
+   craft:
+   - AIR + INGOT + AIR
+   - AIR + INGOT + AIR
+   - AIR + STICK + AIR
+   result: EItem:exsword
+<b>Warning: You need to set ALL 9 ingredients to concretise craft otherwise you may get bugs. Set "AIR" to empty ingredient slot.</b>
+
+== Auto-created recipe ==
+<blockquote><b>
+* WARNING: THIS SYSTEM IS HARD-CODED AND MAY CONTAINS BUGS OR WORKS SLOWLY, IN FUTURE I WILL TRY TO REWORK THIS SYSTEM.
+</b></blockquote>
+====Example:====
+ craft4:
+   craft:
+   - AIR + IRON_INGOT@0@&bIsobyte Ingot@&7Created from hard-pressed iron. + AIR
+   - AIR + IRON_INGOT@0@&bIsobyte Ingot@&7Created from hard-pressed iron. + AIR
+   - AIR + STICK@0 + AIR
+   result: 'IRON_SWORD@0@&9Isobyte Sword@&5Rarity: Uncommon#&m&5--===[&r&6&l Attributes
+     &r&5&m]===--#&5Damage: 6.0-8.0#&3Critical-Damage: 3.0%#&7Durability: [200/200]#&7Track-Chance:
+     3.0%#&3Critical-Chance: 3.0%#&6Level: 1'
+<b>Tip: Auto-creating to hard for initialising, use manual for example and create good recipes :)</b>
+
+
