@@ -1,0 +1,60 @@
+==Main Options==
+{|
+|-
+|Parameter id
+|Example
+|Type
+|Description
+|-
+|id:
+|id: exsword
+|String <b>LOWER-CASE</b> line
+| Uses in all manipulations.
+|-
+|data
+|data: 0
+|Short value
+| Set item data/damaging.
+|-
+|material
+|material: IRON_SWORD
+|String <b>UPPER-CASE</b> line
+| Set item material.
+|-
+|type
+|type: WEAPON
+|String <b>UPPER-CASE</b> line
+| Item type, allowed: <b>WEAPON</b>, ARMOR
+|-
+|rarity
+|rarity: Common
+|String line
+| Set item rarity, used in item leveling system.
+|-
+|level
+|level: 1
+|Integer value
+| Set item level, used in item leveling system.
+|-
+|can-repair
+|can-repair: true
+|Boolean
+| True - you can repair it item.
+|-
+|}
+==Visual Options==
+{|
+|-
+|Parameter id
+|Example
+|Type
+|-
+|name
+|name: '&9Iron Sword'
+|Colored string line
+|-
+|lore
+|lore:<br>- '&4Awesome lore'<br>- '&8Another colored lore line'
+|Colored Array
+|}
+<b>Attributes options - [[Attributes|See this]]</b>
