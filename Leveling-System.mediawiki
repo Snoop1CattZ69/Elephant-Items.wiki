@@ -1,0 +1,31 @@
+== Description ==
+<blockquote>
+<b>Version: 1.4+<br>
+This feature allow players to upgrade his items.<br></b>
+Implemented features:
+* Unique rarity system
+* Creating gui when click on specify sign or anvil.
+</blockquote>
+----
+===Example:===
+ 
+ name: Common // Rarity name and identifier.
+ color: '&f' // Color for item display name.
+ upgrade-mode: 'manual' // Mode for upgrading, can be : Manual, Modifier.
+ 
+ item-cost-modifier: 1.0 // Modifies item cost when player sell the item.
+ attributes-modifier: 1.0 // Used for modifier mode.
+ upgrade-cost-modifier: 1.0 // Modifies upgrade cost when player upgrade item.
+ 
+ attributes-per-level: // All values inrease per 1 level upgrade.
+     durability: 15 // INTEGER.
+     health: 0.03 // DOUBLE
+     health-regen: 0.0085 // DOUBLE
+     damage: 0.08 // DOUBLE
+     dodge-chance: 0.1 // DOUBLE
+     crit-chance: 0.1 // DOUBLE
+     crit-damage: 0.5 // DOUBLE
+     physical-resist: 1.4 // DOUBLE
+     magical-resist: 0.7 // DOUBLE
+
+<b>TIP: Double values allowed in format '#.####', ignores all numbers after 4 symbol</b>
