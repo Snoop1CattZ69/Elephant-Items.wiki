@@ -1,5 +1,5 @@
 
-=ElephantItems - RPG-Based plugin, provides a few features to create custom items.=
+=ElephantItems - RPG-Based plugin, provides a features to create custom items.=
 ===Main features:===
 *Creating custom items using plugin systems
 **able to edit vanilla and set unique-detailed plugin effects/attributes.
