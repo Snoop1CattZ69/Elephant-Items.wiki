@@ -13,13 +13,13 @@
 
 == Setup sign to get blacksmith features ==
 
-1.Put your sign-ID in any sign line. Default sign-ID - EI:Blacksmith<br>
-Screenshots > http://imgur.com/a/EIUPp
+1.Put your sign-ID in any sign line. <b>Default sign-ID - EI:Blacksmith</b><br>
+<b>Screenshots > http://imgur.com/a/EIUPp </b>
 
 == Setup anvil to get blacksmith features ==
 
-Create block structure (on Y coord):
-1.Anvil.
-2.Any block.
-3.Crafting table.
-Screenshots > http://imgur.com/a/9iJ91
+Create block structure (on Y coord):<br>
+1.Anvil.<br>
+2.Any block.<br>
+3.Crafting table.<br>
+<b>Screenshots > http://imgur.com/a/9iJ91 </b>
