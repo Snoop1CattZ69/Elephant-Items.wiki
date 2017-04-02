@@ -1,3 +1,11 @@
+= Update (1.4.3) = 
+* Added 1.9 compatibility.
+* Removed Crafting system.
+
+= Update (1.4.2) =
+* Added 1.10 compatibility
+* Removed dead and non-used code.
+
 = Leveling Update (1.4.0) =
 ===Added:===
 * [[Crafting|Crafting system]]. (removed after 1.4.2)
