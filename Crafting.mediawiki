@@ -1,5 +1,5 @@
 <blockquote><b>
-Version: 1.4+<br>
+Version: 1.4-1.4.2<br>
 Allow you to make crafting without using third-party recipe plugins</b>
 Implemented features:
 * Supports all meta-data on item.
