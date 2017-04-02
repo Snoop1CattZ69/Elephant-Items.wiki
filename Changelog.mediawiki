@@ -1,4 +1,4 @@
-= Leveling Update (1.4.0.0) =
+= Leveling Update (1.4.0) =
 ===Added:===
 * [[Crafting|Crafting system]]. (removed after 1.4.2)
 ** Supports items with meta.<br>Now this system is hard-coded and non-stable.
