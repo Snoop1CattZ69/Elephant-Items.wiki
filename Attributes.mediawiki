@@ -1,68 +1,23 @@
 {|
 |-
-!Identifier
+!Attribute name
 !Value type
-!Example in custom items
-!Options
+!Description
 |-
-|Durability
-!Integer value
-| durability: 300
-|Two modes: Repair, Non-repair
+|PVE-Damage 
+|Double range
+|Responsible for damage inflicted, works only against mobs.
 |-
-|Damage
-!Double range value
-| damage: 2.2-4.4
-|none
+|PVP-Damage
+|Double range 
+|Responsible for damage inflicted, works only against players.
 |-
-|Health
-!Double value
-| health: 1.5
-|none
+|Damage 
+|Double range
+|Responsible for damage inflicted.
 |-
-|Health-Regen
-!Double value
-| health-regen: 0.3
-|none
-|-
-|Physical-Resist(Defence)
-!Double value
-| phys-resist: 10.0
-|none
-|-
-|Magic-Resist
-!Double value
-| magic-resist: 6.0
-|none
-|-
-|Crit-Chance
-!Double percent
-| crit-chance: 3.0
-|none
-|-
-|Crit-Damage
-!Double percent
-| crit-damage: 4.0
-|none
-|-
-|Dodge-Chance
-!Double percent
-| dodge-chance: 2.5
-|none
-|-
-|Track-Chance
-!Double percent
-| track-chance: 0.5
-|none
-|-
-|Level
-!Integer value
-| level: 5
-|none
-|-
-|Rarity
-!String line
-| rarity: Common
-|none
+|Absorb 
+|Double percent
+|With a chance absorbs damage, translating it in life.
 |-
 |}
