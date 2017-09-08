@@ -4,7 +4,8 @@
 '''Attribute name'''
 |style="width: 30%;"|
 '''Value type'''
-!Description
+|style="width: 30%; background-color: orange;"|
+'''Description'''
 |-
 |PVE-Damage 
 |Double range
