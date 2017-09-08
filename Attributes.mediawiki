@@ -1,9 +1,9 @@
 {|
 |-
-!|style="width: 50%;"|
-Attribute name
-!|style="width: 50%;"|
-Value type
+|style="width: 20%;"|
+'''Attribute name'''
+|style="width: 30%;"|
+'''Value type'''
 !Description
 |-
 |PVE-Damage 
