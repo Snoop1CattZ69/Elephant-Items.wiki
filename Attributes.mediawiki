@@ -65,9 +65,4 @@
 | rarity: Common
 |none
 |-
-|HUINYA
-!test
-|50 cm
-|loooong
-|-
 |}
