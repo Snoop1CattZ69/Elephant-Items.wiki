@@ -1,7 +1,7 @@
 {|
 |-
 !Attribute name
-!|style="width: 30%;"|
+!|style="width: 50%;"|
 Value type
 !Description
 |-
