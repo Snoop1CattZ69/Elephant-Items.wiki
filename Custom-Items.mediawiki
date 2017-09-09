@@ -1,60 +1,37 @@
 ==Main Options==
 {|
 |-
-|Parameter id
-|Example
-|Type
-|Description
+!Parameter id !!Example !!Description
 |-
-|id:
-|id: exsword
-|String <b>LOWER-CASE</b> line
-| Uses in all manipulations.
+|ezHelmet: ||ezHelmet: ||Id subject.
 |-
-|data
-|data: 0
-|Short value
-| Set item data/damaging.
+|material: ||material: IRON_HELMET ||Material of the subject.
 |-
-|material
-|material: IRON_SWORD
-|String <b>UPPER-CASE</b> line
-| Set item material.
+|data: ||data: 0 ||Subject data , or his strength.
 |-
-|type
-|type: WEAPON
-|String <b>UPPER-CASE</b> line
-| Item type, allowed: <b>WEAPON</b>, ARMOR
+|is-unbreakable: ||is-unbreakable: true ||If 'true', makes the subject indestructible.
 |-
-|rarity
-|rarity: Common
-|String line
-| Set item rarity, used in item leveling system.
+|repairable: ||repairable: false || If 'true', allows you to repair an subject.
 |-
-|level
-|level: 1
-|Integer value
-| Set item level, used in item leveling system.
+|level: ||level: 1 ||Defines the minimum level of the subject. for wearing, is used in improving the subject.
 |-
-|can-repair
-|can-repair: true
-|Boolean
-| True - you can repair it item.
+|rarity: ||rarity: Common ||Rarity/quality of the subject, is used in improving the subject.
 |-
+|durability: ||durability: 150 || Strength of the object.
 |}
 ==Visual Options==
 {|
 |-
-|Parameter id
-|Example
-|Type
+!Parameter id !!Example !!Description
 |-
-|name
-|name: '&9Iron Sword'
-|Colored string line
+|display-name: ||display-name: '&4eZ&5Helmet' ||Subject name.
 |-
-|lore
-|lore:<br>- '&4Awesome lore'<br>- '&8Another colored lore line'
-|Colored Array
+|lore: ||lore:<br>- '&4eZ&5Helmet&f is best helmet in Minecraft!' ||Item Description.
+|-
+|attributes: ||attributes:<br>health: 2<br> dodge-chance: 2||Attribute of the subject.
+|-
+|enchantment: ||enchantment:<br>- DAMAGE_ALL:2||Overlaid enchantment.
+|-
+|item-flags:||item-flags:<br>- HIDE_ATTRIBUTES<br>- HIDE_UNBREAKABLE||Overlaid flags.
 |}
 <b>Attributes options - [[Attributes|See this]]</b>
