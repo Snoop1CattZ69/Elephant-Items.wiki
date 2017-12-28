@@ -5,7 +5,7 @@
 |-
 |ezHelmet: ||ezHelmet: ||Id subject.
 |-
-|material: ||material: IRON_HELMET ||Material of the subject.
+|material: ||material: IRON_HELMET ||Item material.
 |-
 |data: ||data: 0 ||Subject data , or his strength.
 |-
