@@ -3,35 +3,35 @@
 |-
 !Parameter id !!Example !!Description
 |-
-|ezHelmet: ||ezHelmet: ||Id subject.
+|ezHelmet: ||ezHelmet: ||Item ID, used for initialization.
 |-
 |material: ||material: IRON_HELMET ||Item material.
 |-
-|data: ||data: 0 ||Subject data , or his strength.
+|data: ||data: 0 ||Item data/durability.
 |-
-|is-unbreakable: ||is-unbreakable: true ||If 'true', makes the subject indestructible.
+|is-unbreakable: ||is-unbreakable: true ||If 'true', apply unbreakable flag on item.
 |-
-|repairable: ||repairable: false || If 'true', allows you to repair an subject.
+|repairable: ||repairable: false || If 'true', allows you to repair item.
 |-
-|level: ||level: 1 ||Defines the minimum level of the subject. for wearing, is used in improving the subject.
+|level: ||level: 1 ||Set the minimum level for wearing item.
 |-
-|rarity: ||rarity: Common ||Rarity/quality of the subject, is used in improving the subject.
+|rarity: ||rarity: Common ||Item rarity/quality, used for upgrade system.
 |-
-|durability: ||durability: 150 || Strength of the object.
+|durability: ||durability: 150 || Item durability.
 |}
 ==Visual Options==
 {|
 |-
 !Parameter id !!Example !!Description
 |-
-|display-name: ||display-name: '&4eZ&5Helmet' ||Subject name.
+|display-name: ||display-name: '&4eZ&5Helmet' ||Item display name.
 |-
 |lore: ||lore:<br>- '&4eZ&5Helmet&f is best helmet in Minecraft!' ||Item Description.
 |-
-|attributes: ||attributes:<br>health: 2<br> dodge-chance: 2||Attribute of the subject.
+|attributes: ||attributes:<br>health: 2<br> dodge-chance: 2||Item attributes [[Attributes|see list]].
 |-
-|enchantment: ||enchantment:<br>- DAMAGE_ALL:2||Overlaid enchantment.
+|enchantment: ||enchantment:<br>- DAMAGE_ALL:2||[https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html#field.detail Enchantment]:Level.
 |-
-|item-flags:||item-flags:<br>- HIDE_ATTRIBUTES<br>- HIDE_UNBREAKABLE||Overlaid flags.
+|item-flags:||item-flags:<br>- HIDE_ATTRIBUTES<br>- HIDE_UNBREAKABLE||Flags [https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/ItemFlag.html#enum.constant.detail list].
 |}
 <b>Attributes options - [[Attributes|See this]]</b>
