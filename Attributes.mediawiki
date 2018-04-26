@@ -6,35 +6,35 @@
 |-
 |PVE-Damage 
 |Double range
-|Responsible for damage inflicted, works only against mobs.
+|Changes the damage inflicted on mobs.
 |-
 |PVP-Damage
 |Double range 
-|Responsible for damage inflicted, works only against players.
+|Changes the damage inflicted on another players.
 |-
 |Damage 
 |Double range
-|Responsible for damage inflicted.
+|Changes the all player damage.
 |-
 |Absorb 
 |Double percent
-|With a chance absorbs damage, translating it in life.
+|Absorbs all incoming damage, converting it in your health.
 |-
 |Defence
 |Double value
-|Weduces damage taken.
+|Reduces incoming damage.
 |-
 |Blind-Chance
 |Double percent
-|Chance to blind the opponent when striking.
+|Chance to blind another player when attacking.
 |-
 |Block-Chance
 |Double percent 
-|Chance to block damage upon impact.
+|Chance to block incoming daamge.
 |-
 |Critical-Chance
 |Double percent
-|Chance to inflict critical damage.
+|Chance to perform critical-strike.
 |-
 |Critical-Damage
 |Double percent
@@ -42,55 +42,47 @@
 |-
 |Curse-Chance
 |Double percent
-|Chance imposition of a curse on enemy, forbidding him to use potions.
+|Chance to curse another player, blocking of using any potion.
 |-
 |Disarm-Chance
 |Double percent
-|Chance to disarm the enemy (The weapon does not drop out of the hands)
+|Chance to curse another player, blocking of using any weapon.
 |-
 |Dodge-Chance
 |Double percent
-|Chance dodge the impact.
-|-
-|Durability
-|Integer value
-|Responsible for strength to subject matter.
+|Chance dodge the incoming damage.
 |-
 |Health
 |Double value
-|Increases the number of lives.
+|Changes the max health amount.
 |-
 |Health-Regen
 |Double value
-|Increases the speed of life regeneration.
+|Increases amount of health regeneration.
 |-
 |Fire-Chance
 |Double percent
-|Chance to set fire to the enemy when striking.
-|-
-|Level
-|Integer percent
-|The minimum level for donning this item.
+|Chance to burn another player when attacking.
 |-
 |Lifesteal
 |Double percent
-|As a percentage, steals life from the enemy when dealing damage.
+|Converts % of dealt damage to your health
 |-
 |Poison-Chance
 |Double percent
-|Chance to poison the enemy when striking.
+|Chance to poison another player when attacking.
 |-
 |Push
 |Double value
-|Increases repulsion enemy.
+|Increases repulsion another player when attacking.
 |-
 |Reflect
 |Double percent
-|Chance to reflect the damage.
+|Chance to reflect the incoming damage to attacker.
 |-
 |Root-Chance
 |Double percent
-|Chance to completely stop the opponent when striking. (Allows an attack)
+|Chance to stop another player at point when attacking.
 |-
 |Speed
 |Double percent
@@ -98,15 +90,15 @@
 |-
 |Stun-Chance
 |Double percent
-|Chance to stun the opponent when striking.
+|Chance to stun another player at point when attacking.
 |-
 |Wither-Chance
 |Double percent
-|The chance to impose a withering on the enemy when striking.
+|Chance to apply wither effect to another player when attacking.
 |-
 |Wounds-Chance
 |Double percent
-|Chance to injure the enemy, thereby slowing it down.
+|Chance to slow another player when attacking.
 |-
 |XP-Bonus
 |Double percent
