@@ -1,3 +1,9 @@
+= Update (1.5.1.0) =
+* Removed old EItem algorithm.
+* Created three unique builders: Shield, Weapon and Armour builders.
+* Option 'item-type' removed, builders automatically checks item type using 'material' option
+* Now Enchantments and Hide-Flags works correctly!
+
 = Update (1.5.0.0) =
 * Plugin rewrited and ported to EJCore 1.2.1.5-BETA
 What's work in this version?
