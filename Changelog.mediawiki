@@ -1,3 +1,19 @@
+= Update (1.5.0.0) =
+* Plugin rewrited and ported to EJCore 1.2.1.5-BETA
+What's work in this version?
+* Item system and attributes works fully.
+* Blacksmith, upgrading and selling items.
+What's changed?
+* Added ChestGUI for /ei stats command.
+* Now attributes can work as modifier and float value, for using modifier simply add "%" in attribute value (example: health: 15%) (not work with PVP,PVE and normal Damage attributes).
+* Rarity system most simplified
+* Extended ItemHash system, now you can use it in configurations, All EItems get own hash in configurations. In future ItemHash can be used in Crafting system, Drops and for MythicMobs.
+What's happen with old EItems from B47 v1.4.3*?
+* All EItems from Build 47 can be imported into 1.5.0.0, I've done a unique importer for this version. Just drop all your old items in "items" folder.
+
+All the next month I will remove old features and add few new.
+<blockquote>This version not stable, use it only for helping me fix bugs and adding new features.</blockquote>
+
 = Update (1.4.3) = 
 * Added 1.9 compatibility.
 * Removed Crafting system.
