@@ -1,6 +1,6 @@
 == Description ==
 <blockquote>
-<b>Version: 1.4+<br>
+<b>Version: 1.4-1.4.3<br>
 Uniquely-developed quality system provides the ability to maximize the customization of weapons.<br>
 Each quality allows you to control the object and its attributes. You are not limited in the quantity of qualities created for things.<br></b>
 Implemented features:
