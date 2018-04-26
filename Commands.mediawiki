@@ -10,17 +10,21 @@
 ! Permission
 ! Description
 |-
-| /ei me
-| elephantitems.me.stats
-| Show summ of all your stats.
+| /ei stats
+| elephantitems.commands.stats
+| Show all your stat
 |-
-| /ei chattr
-| elephantitems.me.attrib
-| Show your attributes. (work only with SkillAPI)
+| /ei sell
+| elephantitems.commands.sell
+| Sell item in main hand (Install vault for working)
 |-
 | /ei help
-| elephantitems.help
-| Show available EI commands.
+| elephantitems.admin.help
+| Show all available commands
+|-
+| /ei blacksmith
+| elephantitems.commands.blacksmith
+| Open Blacksmith gui
 |}
 
 == Admin Commands ==
@@ -30,41 +34,13 @@
 ! Permission
 ! Description
 |-
-| /ei type
-| elephantitems.admin.type
-| Show Minecraft name of item in your hand.
+| /ei give <ei_item> {player}
+| elephantitems.admin.give
+| Give item <ei_item> to player <player>.
 |-
-| /ie help
-| elephantitems.ie.help
-| Show all available ItemEditor commands.
-|-
-| /ie list (page)
-| elephantitems.ie.list
-| Show list with all created item in server.
-|-
-| /ie item <nowiki><itemId></nowiki>
-| elephantitems.ie.item
-| Pick item <nowiki><itemId></nowiki> for editing.
-|-
-| /ie give <nowiki><itemId></nowiki> (player)
-| elephantitems.ie.give
-| Give you/player item <nowiki><itemId></nowiki>
-|-
-| /ie create <nowiki><itemId> <template></nowiki>
-| elephantitems.ie.create
-| Create item <nowiki><itemId> with template <template></nowiki><br>Available templates : <b>Armor, Weapon.</b>
-|-
-| /ie delete <nowiki><itemId></nowiki>
-| elephantitems.ie.delete
-| Unregister and removes item from server.
-|-
-| /ie applyAttr <nowiki><attr> <newValue></nowiki>
-| elepanitems.ie.applyattr
-| Set [[Attributes|attribute]] <nowiki><attr> value <newValue></nowiki>
-|-
-| /ie rarity <nowiki><rarity></nowiki>
-| elephantitems.ie.rarity
-| Sets rarity to picked item.
+| /ei upgrade {level}
+| elephantitems.admin.upgrade
+| Upgrade item in main hand
 |-
 |}
 
