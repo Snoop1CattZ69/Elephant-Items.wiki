@@ -29,4 +29,4 @@ Implemented features:
      physical-resist: 1.4 // DOUBLE
      magical-resist: 0.7 // DOUBLE
 
-<b>TIP: Double values allowed in format '#.####', ignores all numbers after 4 symbol</b>
+<b>TIP: Double values allowed in format '#.###', ignores all numbers after 4 symbol</b>
