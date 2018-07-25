@@ -1,3 +1,4 @@
+= WIKI IS OUTDATED, BUT STILL BE USED IN SOME WAYS =
 
 =ElephantItems - RPG-Based plugin, provides a features to create custom items.=
 ===Main features:===
