@@ -32,3 +32,5 @@ SomeItem:
     dodge: '5'
 #TWO_HANDED, SHIELD, ARMOR_HELMET, ARMOR_CHESTPLATE, ARMOR_LEGGINGS, ARMOR_BOOTS, TOOL
   type: ONE_HANDED 
+```
+[Example](https://i.imgur.com/xd1Qqot.png)
